@@ -2,13 +2,14 @@ from tkinter import Tk, Entry, Button, StringVar
 
 class Calculator:
     def __init__(self,master):
-        master.title("Калькулятор")
-        master.geometry('357x420+0+0') 
-        master.config(bg='gray')
+        master.title("Калькулятор")     #Титул
+        master.geometry('357x420+0+0')      #Разрешение программы
+        master.config(bg='gray')    #background программы
         master.resizable(False,False)
 
         self.equation=StringVar()
         self.entry_value=''
+        #Цвет кнопок
         Entry(width=17,bg='#ccddff',font=('Arial Bold',28), textvariable=self.equation).place(x=0,y=0)
 
         Button(width=11,height=4,text='(',relief='flat',bg='white',command=lambda:self.show('(')).place(x=0,y=50)
